@@ -3,6 +3,7 @@
 This is a modern full-stack web application built with React, TypeScript, and Express.js. "Profitable Pixels" is a marketing/lead generation website for a web analytics SaaS platform that helps businesses reduce remarketing costs by 15% and increase conversions through audience segmentation, conversion tracking, real-time analytics, and AI-powered insights. It uses a monorepo structure with shared TypeScript types and schemas between the frontend and backend, providing type safety across the entire stack.
 
 ## Recent Updates (October 2025)
+- **Analytics Tracking**: Installed Google Analytics 4 (G-LVNT65DB7H) and Google Tag Manager (GTM-NDQHS6M8) for comprehensive user tracking and analytics
 - **Logo Implementation**: Updated site with custom Profitable Pixels transparent logo across header, footer, and favicon
 - **SEO Optimization**: Created comprehensive suite of 25 SEO and AI optimization files in public folder
 - **Meta Tags**: Added complete Open Graph and Twitter card meta tags for social sharing
