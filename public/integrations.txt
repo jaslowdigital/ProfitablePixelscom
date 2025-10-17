@@ -1,0 +1,436 @@
+# Integration Partners & Platforms
+# Profitable Pixels - Third-Party Integration Directory
+# Last Updated: October 17, 2025
+
+## ADVERTISING PLATFORMS
+
+### Google Ads:
+- Integration Type: Native API
+- Features: Audience sync, conversion tracking, automated bidding
+- Setup Time: 5 minutes
+- Documentation: /integrations/google-ads
+- Sync Frequency: Real-time
+- Data Flow: Bidirectional
+
+### Facebook Ads / Meta:
+- Integration Type: Conversions API
+- Features: Custom audiences, conversion events, attribution
+- Setup Time: 10 minutes
+- Documentation: /integrations/facebook-ads
+- Sync Frequency: Real-time
+- Data Flow: Bidirectional
+
+### LinkedIn Ads:
+- Integration Type: Insight Tag + API
+- Features: Matched audiences, conversion tracking
+- Setup Time: 8 minutes
+- Documentation: /integrations/linkedin-ads
+- Sync Frequency: Hourly
+- Data Flow: Bidirectional
+
+### Twitter/X Ads:
+- Integration Type: Conversion API
+- Features: Tailored audiences, conversion events
+- Setup Time: 7 minutes
+- Documentation: /integrations/twitter-ads
+
+### Microsoft Advertising (Bing):
+- Integration Type: UET + API
+- Features: Remarketing lists, conversion import
+- Setup Time: 6 minutes
+- Documentation: /integrations/microsoft-ads
+
+### TikTok Ads:
+- Integration Type: Events API
+- Features: Custom audiences, conversion tracking
+- Setup Time: 10 minutes
+- Documentation: /integrations/tiktok-ads
+
+### Pinterest Ads:
+- Integration Type: Tag + API
+- Features: Conversion tracking, audience targeting
+- Setup Time: 8 minutes
+- Documentation: /integrations/pinterest-ads
+
+### Snapchat Ads:
+- Integration Type: Snap Pixel + CAPI
+- Features: Custom audiences, events
+- Setup Time: 9 minutes
+- Documentation: /integrations/snapchat-ads
+
+## E-COMMERCE PLATFORMS
+
+### Shopify:
+- Integration Type: App
+- Features: Automatic tracking, product analytics, cart tracking
+- Setup Time: 3 minutes (one-click install)
+- App Store: Available
+- Documentation: /integrations/shopify
+- Pricing: Free
+
+### WooCommerce:
+- Integration Type: WordPress Plugin
+- Features: Order tracking, product analytics, funnel analysis
+- Setup Time: 5 minutes
+- Plugin Repository: WordPress.org
+- Documentation: /integrations/woocommerce
+- Pricing: Free
+
+### BigCommerce:
+- Integration Type: App
+- Features: Revenue tracking, customer journey
+- Setup Time: 5 minutes
+- Documentation: /integrations/bigcommerce
+
+### Magento:
+- Integration Type: Extension
+- Features: Advanced e-commerce analytics
+- Setup Time: 10 minutes
+- Documentation: /integrations/magento
+
+### Wix:
+- Integration Type: App Market
+- Features: Website analytics, conversion tracking
+- Setup Time: 4 minutes
+- Documentation: /integrations/wix
+
+### Squarespace:
+- Integration Type: Code injection
+- Features: Analytics tracking, goals
+- Setup Time: 6 minutes
+- Documentation: /integrations/squarespace
+
+## CRM & SALES
+
+### Salesforce:
+- Integration Type: AppExchange App
+- Features: Lead tracking, sales attribution, account insights
+- Setup Time: 15 minutes
+- AppExchange: Available
+- Documentation: /integrations/salesforce
+- Pricing: Free (API limits apply)
+
+### HubSpot:
+- Integration Type: Native Integration
+- Features: Contact enrichment, lifecycle tracking, attribution
+- Setup Time: 8 minutes
+- Marketplace: Available
+- Documentation: /integrations/hubspot
+- Pricing: Free
+
+### Pipedrive:
+- Integration Type: API Integration
+- Features: Deal tracking, revenue attribution
+- Setup Time: 10 minutes
+- Documentation: /integrations/pipedrive
+
+### Zoho CRM:
+- Integration Type: Marketplace App
+- Features: Lead scoring, sales analytics
+- Setup Time: 12 minutes
+- Documentation: /integrations/zoho
+
+### Microsoft Dynamics:
+- Integration Type: Connector
+- Features: Customer insights, attribution
+- Setup Time: 15 minutes
+- Documentation: /integrations/dynamics
+
+## MARKETING AUTOMATION
+
+### Mailchimp:
+- Integration Type: API
+- Features: Email campaign tracking, subscriber behavior
+- Setup Time: 7 minutes
+- Documentation: /integrations/mailchimp
+
+### Klaviyo:
+- Integration Type: Native
+- Features: E-commerce email tracking, segmentation sync
+- Setup Time: 8 minutes
+- Documentation: /integrations/klaviyo
+
+### ActiveCampaign:
+- Integration Type: API
+- Features: Automation tracking, contact sync
+- Setup Time: 9 minutes
+- Documentation: /integrations/activecampaign
+
+### Marketo:
+- Integration Type: REST API
+- Features: Lead tracking, program attribution
+- Setup Time: 15 minutes
+- Documentation: /integrations/marketo
+
+### Pardot (Salesforce):
+- Integration Type: Connector
+- Features: B2B tracking, campaign attribution
+- Setup Time: 12 minutes
+- Documentation: /integrations/pardot
+
+### SendGrid:
+- Integration Type: API
+- Features: Email engagement tracking
+- Setup Time: 6 minutes
+- Documentation: /integrations/sendgrid
+
+### Braze:
+- Integration Type: Native
+- Features: Customer engagement tracking
+- Setup Time: 10 minutes
+- Documentation: /integrations/braze
+
+## CONTENT MANAGEMENT
+
+### WordPress:
+- Integration Type: Plugin
+- Features: Page analytics, visitor tracking, content performance
+- Setup Time: 3 minutes
+- Plugin Repository: WordPress.org
+- Documentation: /integrations/wordpress
+- Downloads: 100K+
+- Rating: 4.8/5
+
+### Drupal:
+- Integration Type: Module
+- Features: Content analytics, user tracking
+- Setup Time: 8 minutes
+- Documentation: /integrations/drupal
+
+### Webflow:
+- Integration Type: Custom code
+- Features: Website analytics, conversion tracking
+- Setup Time: 5 minutes
+- Documentation: /integrations/webflow
+
+### Ghost:
+- Integration Type: Code injection
+- Features: Blog analytics, reader engagement
+- Setup Time: 6 minutes
+- Documentation: /integrations/ghost
+
+## COMMUNICATION & COLLABORATION
+
+### Slack:
+- Integration Type: App
+- Features: Analytics alerts, report sharing, notifications
+- Setup Time: 3 minutes
+- Slack App Directory: Available
+- Documentation: /integrations/slack
+- Notifications: Real-time alerts, scheduled reports
+
+### Microsoft Teams:
+- Integration Type: Connector
+- Features: Report notifications, alerts
+- Setup Time: 5 minutes
+- Documentation: /integrations/teams
+
+### Discord:
+- Integration Type: Webhook
+- Features: Analytics notifications
+- Setup Time: 4 minutes
+- Documentation: /integrations/discord
+
+### Telegram:
+- Integration Type: Bot
+- Features: Alert notifications, quick stats
+- Setup Time: 6 minutes
+- Documentation: /integrations/telegram
+
+## AUTOMATION & WORKFLOW
+
+### Zapier:
+- Integration Type: Zapier App
+- Features: 1000+ app connections, custom workflows
+- Setup Time: 5 minutes
+- Zapier Directory: Available
+- Documentation: /integrations/zapier
+- Triggers: New conversion, segment update, goal completion
+- Actions: Create segment, track event, generate report
+
+### Make (Integromat):
+- Integration Type: Module
+- Features: Advanced automation workflows
+- Setup Time: 8 minutes
+- Documentation: /integrations/make
+
+### IFTTT:
+- Integration Type: Service
+- Features: Simple automation
+- Setup Time: 4 minutes
+- Documentation: /integrations/ifttt
+
+### n8n:
+- Integration Type: Node
+- Features: Self-hosted automation
+- Setup Time: 10 minutes
+- Documentation: /integrations/n8n
+
+## PAYMENT PROCESSORS
+
+### Stripe:
+- Integration Type: Webhook
+- Features: Revenue tracking, subscription analytics, churn analysis
+- Setup Time: 7 minutes
+- Documentation: /integrations/stripe
+
+### PayPal:
+- Integration Type: IPN + API
+- Features: Transaction tracking, revenue attribution
+- Setup Time: 9 minutes
+- Documentation: /integrations/paypal
+
+### Square:
+- Integration Type: API
+- Features: POS analytics, online payment tracking
+- Setup Time: 8 minutes
+- Documentation: /integrations/square
+
+### Braintree:
+- Integration Type: Webhook
+- Features: Payment analytics, subscription tracking
+- Setup Time: 8 minutes
+- Documentation: /integrations/braintree
+
+## ANALYTICS & DATA
+
+### Google Analytics 4:
+- Integration Type: Data import/export
+- Features: Data enrichment, cross-platform insights
+- Setup Time: 10 minutes
+- Documentation: /integrations/google-analytics
+
+### Mixpanel:
+- Integration Type: API
+- Features: Event data sharing, cohort analysis
+- Setup Time: 12 minutes
+- Documentation: /integrations/mixpanel
+
+### Amplitude:
+- Integration Type: Data pipeline
+- Features: Product analytics integration
+- Setup Time: 13 minutes
+- Documentation: /integrations/amplitude
+
+### Segment:
+- Integration Type: Destination
+- Features: Unified data collection
+- Setup Time: 8 minutes
+- Segment Catalog: Available
+- Documentation: /integrations/segment
+
+### Snowflake:
+- Integration Type: Data warehouse
+- Features: Raw data export, custom analysis
+- Setup Time: 20 minutes
+- Documentation: /integrations/snowflake
+
+### BigQuery:
+- Integration Type: Export
+- Features: SQL analysis, ML integration
+- Setup Time: 15 minutes
+- Documentation: /integrations/bigquery
+
+## SUPPORT & HELPDESK
+
+### Zendesk:
+- Integration Type: App
+- Features: Customer support analytics, ticket correlation
+- Setup Time: 10 minutes
+- Documentation: /integrations/zendesk
+
+### Intercom:
+- Integration Type: API
+- Features: Conversation tracking, user enrichment
+- Setup Time: 8 minutes
+- Documentation: /integrations/intercom
+
+### Freshdesk:
+- Integration Type: Marketplace App
+- Features: Support analytics, user identification
+- Setup Time: 9 minutes
+- Documentation: /integrations/freshdesk
+
+### Help Scout:
+- Integration Type: API
+- Features: Customer context, support metrics
+- Setup Time: 8 minutes
+- Documentation: /integrations/helpscout
+
+## DEVELOPMENT & DEPLOYMENT
+
+### GitHub:
+- Integration Type: GitHub App
+- Features: Deployment tracking, release analytics
+- Setup Time: 6 minutes
+- GitHub Marketplace: Available
+- Documentation: /integrations/github
+
+### GitLab:
+- Integration Type: Integration
+- Features: CI/CD analytics, deployment tracking
+- Setup Time: 7 minutes
+- Documentation: /integrations/gitlab
+
+### Vercel:
+- Integration Type: Integration
+- Features: Deployment analytics, performance tracking
+- Setup Time: 5 minutes
+- Documentation: /integrations/vercel
+
+### Netlify:
+- Integration Type: Build plugin
+- Features: Deploy tracking, build analytics
+- Setup Time: 6 minutes
+- Documentation: /integrations/netlify
+
+## CUSTOM INTEGRATIONS
+
+### REST API:
+- Access: All plans
+- Documentation: https://docs.profitablepixels.com/api
+- Rate Limits: Plan-based
+- Authentication: API key, OAuth 2.0
+
+### Webhooks:
+- Events: 20+ event types
+- Delivery: Real-time
+- Retry: Automatic with backoff
+- Documentation: /webhooks
+
+### GraphQL:
+- Status: Beta
+- Endpoint: /graphql
+- Documentation: /graphql/docs
+
+### SDKs Available:
+- JavaScript/Node.js
+- Python
+- Ruby
+- PHP
+- Go
+- Java
+- .NET
+- Swift (iOS)
+- Kotlin (Android)
+
+## INTEGRATION SUPPORT
+
+### Setup Assistance:
+- Documentation: Comprehensive guides
+- Video Tutorials: Step-by-step
+- Support: Email, chat, phone
+- Community: Slack, Discord
+
+### Integration Requests:
+Submit requests: integrations@profitablepixels.com (example)
+Vote on roadmap: profitablepixels.com/integrations/vote (example)
+Custom integrations: Enterprise plans
+
+## MARKETPLACE
+
+Coming Soon:
+- Third-party developer integrations
+- Custom connectors marketplace
+- Integration templates
+- Community-built workflows

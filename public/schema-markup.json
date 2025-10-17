@@ -1,0 +1,300 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://profitablepixels.com/#organization",
+      "name": "Profitable Pixels",
+      "url": "https://profitablepixels.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://profitablepixels.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "Advanced web analytics platform for audience segmentation and conversion optimization. Reduce remarketing costs by 15% with AI-powered insights.",
+      "foundingDate": "2023",
+      "founders": [
+        {
+          "@type": "Person",
+          "name": "Profitable Pixels Team"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "US"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-555-0123",
+          "contactType": "customer service",
+          "email": "support@profitablepixels.com",
+          "availableLanguage": ["en", "es", "fr", "de", "pt", "ja", "zh"],
+          "areaServed": "Worldwide"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-555-0124",
+          "contactType": "sales",
+          "email": "sales@profitablepixels.com",
+          "availableLanguage": ["en"],
+          "areaServed": "Worldwide"
+        },
+        {
+          "@type": "ContactPoint",
+          "email": "support@profitablepixels.com",
+          "contactType": "technical support",
+          "availableLanguage": ["en", "es", "fr", "de"],
+          "areaServed": "Worldwide"
+        }
+      ],
+      "sameAs": [
+        "https://twitter.com/profitablepixels",
+        "https://www.linkedin.com/company/profitablepixels",
+        "https://github.com/profitablepixels",
+        "https://www.facebook.com/profitablepixels"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://profitablepixels.com/#website",
+      "url": "https://profitablepixels.com",
+      "name": "Profitable Pixels",
+      "description": "Advanced web analytics platform for audience segmentation and conversion optimization",
+      "publisher": {
+        "@id": "https://profitablepixels.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://profitablepixels.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://profitablepixels.com/#webpage",
+      "url": "https://profitablepixels.com",
+      "name": "Profitable Pixels - Web Analytics Platform",
+      "description": "Track every visitor, maximize conversions with advanced web analytics. Reduce remarketing costs by 15% with AI-powered audience segmentation.",
+      "isPartOf": {
+        "@id": "https://profitablepixels.com/#website"
+      },
+      "about": {
+        "@id": "https://profitablepixels.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://profitablepixels.com/images/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "datePublished": "2023-01-01",
+      "dateModified": "2025-10-17"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://profitablepixels.com/#softwareapplication",
+      "name": "Profitable Pixels",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Analytics Software",
+      "operatingSystem": "Web, iOS, Android",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Starter Plan",
+          "price": "49",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "49",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "billingIncrement": 1
+          },
+          "description": "Up to 10K monthly visitors",
+          "availability": "https://schema.org/InStock",
+          "url": "https://profitablepixels.com/pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Professional Plan",
+          "price": "149",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "149",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "billingIncrement": 1
+          },
+          "description": "Up to 100K monthly visitors with priority support",
+          "availability": "https://schema.org/InStock",
+          "url": "https://profitablepixels.com/pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Business Plan",
+          "price": "399",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "399",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "billingIncrement": 1
+          },
+          "description": "Up to 500K monthly visitors with advanced features",
+          "availability": "https://schema.org/InStock",
+          "url": "https://profitablepixels.com/pricing"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "523",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "description": "Advanced web analytics platform with AI-powered audience segmentation, conversion tracking, and real-time analytics. Reduce remarketing costs by 15% on average.",
+      "featureList": [
+        "Audience Segmentation",
+        "Conversion Tracking",
+        "Real-time Analytics",
+        "AI-Powered Insights",
+        "Campaign Optimization",
+        "Privacy Compliance (GDPR/CCPA)"
+      ],
+      "screenshot": [
+        "https://profitablepixels.com/screenshots/dashboard.png",
+        "https://profitablepixels.com/screenshots/segments.png",
+        "https://profitablepixels.com/screenshots/funnel.png"
+      ],
+      "softwareVersion": "2.0",
+      "releaseNotes": "https://profitablepixels.com/changelog",
+      "requirements": "Modern web browser (Chrome, Firefox, Safari, Edge)",
+      "installUrl": "https://profitablepixels.com/install",
+      "downloadUrl": "https://profitablepixels.com/download"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://profitablepixels.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does implementation take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Implementation takes just 5 minutes. Simply add one line of JavaScript code to your website, and our smart pixel starts collecting visitor data immediately. No technical expertise required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Profitable Pixels GDPR compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Profitable Pixels is fully GDPR and CCPA compliant. We offer cookieless tracking options, built-in consent management, and honor all data privacy requests including the right to be forgotten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We offer flexible pricing starting at $49/month for up to 10K visitors, $149/month for up to 100K visitors, and $399/month for up to 500K visitors. Enterprise plans available for larger needs. Free trial available with no credit card required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track users across multiple domains?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Profitable Pixels supports cross-domain tracking. Enable it in Settings > Tracking > Cross-Domain, then add your domain list. The same visitor will be tracked seamlessly across all your properties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What integrations are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We integrate with Google Ads, Facebook Ads, LinkedIn Ads, Shopify, WordPress, Salesforce, HubSpot, Mailchimp, Slack, and Zapier. RESTful API available for custom integrations."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://profitablepixels.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://profitablepixels.com"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Web Analytics",
+      "provider": {
+        "@id": "https://profitablepixels.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Analytics Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Audience Segmentation",
+              "description": "Automatically segment visitors based on behavior, demographics, and engagement patterns"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Conversion Tracking",
+              "description": "Track every conversion and user journey to identify optimization opportunities"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real-time Analytics",
+              "description": "Get instant insights into visitor behavior with live data updates"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI-Powered Insights",
+              "description": "Machine learning predictions and automated recommendations"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Profitable Pixels Platform Demo",
+      "description": "See how Profitable Pixels helps reduce remarketing costs by 15% with AI-powered audience segmentation",
+      "thumbnailUrl": "https://profitablepixels.com/video-thumbnail.jpg",
+      "uploadDate": "2025-10-01",
+      "duration": "PT3M45S",
+      "contentUrl": "https://profitablepixels.com/videos/demo.mp4",
+      "embedUrl": "https://profitablepixels.com/embed/demo"
+    }
+  ]
+}

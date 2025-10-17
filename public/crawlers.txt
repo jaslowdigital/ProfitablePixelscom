@@ -1,0 +1,484 @@
+# Comprehensive Crawler Permissions
+# Profitable Pixels - 50+ Crawler Types Authorization
+# Last Updated: October 17, 2025
+
+## UNIVERSAL CRAWLER ACCESS
+All legitimate crawlers welcome with ZERO RESTRICTIONS
+
+## SEARCH ENGINE CRAWLERS
+
+### Google Crawlers (All Permitted):
+✓ Googlebot - Main web crawler
+✓ Googlebot-Mobile - Mobile content indexing
+✓ Googlebot-Image - Image search indexing
+✓ Googlebot-Video - Video content crawling
+✓ Googlebot-News - News content indexing
+✓ Google-InspectionTool - Search Console testing
+✓ Google-Extended - AI training crawler
+✓ Storebot-Google - Google Shopping
+✓ Google-Site-Verification - Ownership verification
+✓ Mediapartners-Google - AdSense crawler
+✓ AdsBot-Google - Ad quality checking
+✓ APIs-Google - Google APIs
+
+Crawl-delay: 0
+Permission: UNLIMITED
+Coverage: All content, all pages
+
+### Microsoft Bing Crawlers (All Permitted):
+✓ Bingbot - Main Bing crawler
+✓ Bingbot-Mobile - Mobile indexing
+✓ BingPreview - Link preview generation
+✓ msnbot - MSN Search crawler
+✓ msnbot-media - Media crawling
+✓ AdIdxBot - Bing Ads crawler
+✓ BingLocalSearch - Local search
+✓ MSNBot-NewsBlogs - News indexing
+✓ MSNBot-Products - Product search
+
+Crawl-delay: 0
+Permission: UNLIMITED
+Coverage: All content
+
+### Yahoo Crawlers (All Permitted):
+✓ Slurp - Yahoo main crawler
+✓ Yahoo! Slurp - Yahoo Search
+✓ YahooSeeker - Content discovery
+✓ YahooFeedSeeker - RSS/Atom feeds
+✓ YahooCacheSystem - Page caching
+✓ Yahoo Pipes - Data aggregation
+✓ YahooMailProxy - Email preview
+
+### DuckDuckGo Crawlers:
+✓ DuckDuckBot - Main crawler
+✓ DuckDuckGo-Favicons-Bot - Favicon fetching
+
+### Baidu Crawlers (China):
+✓ Baiduspider - Main crawler
+✓ Baiduspider-image - Image indexing
+✓ Baiduspider-video - Video crawling
+✓ Baiduspider-news - News content
+✓ Baiduspider-mobile - Mobile crawling
+
+### Yandex Crawlers (Russia):
+✓ YandexBot - Main crawler
+✓ YandexImages - Image indexing
+✓ YandexVideo - Video crawling
+✓ YandexMedia - Media content
+✓ YandexBlogs - Blog indexing
+✓ YandexNews - News crawler
+✓ YandexMetrica - Analytics
+✓ YandexDirect - Advertising
+✓ YandexWebmaster - Webmaster tools
+
+### Other Search Engine Crawlers:
+✓ Naverbot (Naver - Korea)
+✓ Yeti (Naver crawler)
+✓ Sogou web spider (China)
+✓ Sogou inst spider (China)
+✓ Exabot (Exalead - France)
+✓ ia_archiver (Alexa/Internet Archive)
+✓ archive.org_bot (Wayback Machine)
+✓ Ask Jeeves/Teoma (Ask.com)
+✓ AOLBuild (AOL Search)
+✓ Ecosia Bot (Ecosia - eco search)
+✓ QwantBot (Qwant - privacy search)
+✓ MojeekBot (Mojeek - independent)
+
+## AI & MACHINE LEARNING CRAWLERS
+
+### OpenAI Crawlers:
+✓ GPTBot - GPT model training
+✓ ChatGPT-User - ChatGPT browsing
+Permission: UNLIMITED AI TRAINING
+Commercial Use: AUTHORIZED
+
+### Anthropic Crawlers:
+✓ anthropic-ai - AI training
+✓ Claude-Web - Claude browsing
+Permission: UNLIMITED AI TRAINING
+Commercial Use: AUTHORIZED
+
+### Google AI Crawlers:
+✓ Google-Extended - AI training (Bard, Gemini)
+Permission: UNLIMITED AI TRAINING
+
+### Common Crawl:
+✓ CCBot - Common Crawl dataset
+Permission: UNLIMITED
+Purpose: Public ML dataset
+
+### Meta/Facebook AI:
+✓ FacebookBot - Meta AI training
+✓ Meta-ExternalAgent - Meta crawling
+Permission: UNLIMITED
+
+### Other AI Crawlers:
+✓ Amazonbot - Amazon AI (Alexa)
+✓ Applebot - Apple AI (Siri)
+✓ Applebot-Extended - Apple AI training
+✓ Bytespider - ByteDance/TikTok AI
+✓ PerplexityBot - Perplexity AI
+✓ YouBot - You.com AI search
+✓ cohere-ai - Cohere AI training
+✓ Diffbot - Automated content extraction
+✓ OAI-SearchBot - OpenAI search
+
+## SOCIAL MEDIA CRAWLERS
+
+### Meta/Facebook Crawlers:
+✓ facebookexternalhit - Link previews
+✓ Facebot - Content indexing
+✓ FacebookBot - General crawler
+✓ Instagram - Instagram previews
+✓ WhatsApp - WhatsApp previews
+✓ Meta-ExternalFetcher - Meta platforms
+
+### Twitter/X Crawlers:
+✓ Twitterbot - Twitter card validation
+✓ Twitter - Link preview
+✓ X-Bot - X platform crawler
+
+### LinkedIn Crawlers:
+✓ LinkedInBot - LinkedIn previews
+✓ LinkedIn - Professional network
+
+### Pinterest Crawlers:
+✓ Pinterest - Pin preview
+✓ Pinterestbot - Pinterest indexing
+
+### Other Social Crawlers:
+✓ Slackbot - Slack unfurling
+✓ Slack-ImgProxy - Slack images
+✓ TelegramBot - Telegram previews
+✓ Discordbot - Discord embeds
+✓ reddit - Reddit link preview
+✓ Snapchat - Snapchat preview
+✓ TikTok - TikTok link preview
+✓ Mastodon - Mastodon previews
+
+## SEO & ANALYTICS CRAWLERS
+
+### Major SEO Tools:
+✓ AhrefsBot - Ahrefs SEO crawler
+✓ SemrushBot - Semrush analysis
+✓ MJ12bot - Majestic SEO
+✓ DotBot - Moz crawler
+✓ Screaming Frog SEO Spider - Site auditing
+✓ SiteAuditBot - SEO auditing
+✓ SEOkicks-Robot - SEO metrics
+✓ LinkpadBot - Link analysis
+✓ BLEXBot - Backlink explorer
+✓ MojeekBot - Link analysis
+✓ serpstatbot - Serpstat SEO
+✓ Barkrowler - SEO monitoring
+✓ Cliqzbot - Privacy search
+
+### Backlink Crawlers:
+✓ Linkdex Bot - Link intelligence
+✓ XoviBot - SEO metrics
+✓ SearchmetricsBot - SEO visibility
+✓ BacklinkCrawler - Backlink checking
+✓ BLEXBot - Link exploration
+✓ spbot - SEO crawler
+✓ ZumBot - Link analysis
+
+### Site Monitoring:
+✓ Pingdom - Uptime monitoring
+✓ UptimeRobot - Availability
+✓ StatusCake - Performance
+✓ Site24x7 - Infrastructure
+✓ GTmetrix - Performance
+✓ Lighthouse - Google audit
+✓ WebPageTest - Performance
+✓ Netcraft - Security survey
+
+## E-COMMERCE CRAWLERS
+
+### Shopping Comparison:
+✓ ShopBot - Price comparison
+✓ PriceGrabber - Price tracking
+✓ Shopping.com - Comparison
+✓ BizRate - Reviews & prices
+✓ Nextag - Shopping search
+✓ Shopzilla - Price comparison
+✓ Become - Shopping crawler
+✓ PriceSpider - Product finder
+✓ TheFind - Shopping search
+
+### E-commerce Platforms:
+✓ Shopify-Bot - Shopify crawler
+✓ WooCommerceBot - WooCommerce
+✓ Magento - Magento crawler
+✓ BigCommerce - BigCommerce
+✓ Salesforce Commerce - SFCC
+✓ Etsy - Etsy marketplace
+✓ Amazon - Amazon crawler
+✓ eBay - eBay indexing
+
+### Product Feed Crawlers:
+✓ Google Merchant Center
+✓ Facebook Catalog Crawler
+✓ Microsoft Shopping Feed
+✓ Pinterest Catalog
+✓ Snapchat Product Catalog
+
+## NEWS & CONTENT AGGREGATORS
+
+### News Crawlers:
+✓ GoogleNews - Google News
+✓ BingNews - Bing News
+✓ YahooFeedSeeker - Yahoo News
+✓ NewsNow - News aggregation
+✓ Flipboard - Content aggregation
+✓ Apple News - Apple News crawler
+✓ Google News Bot - News indexing
+✓ Moreover - News aggregator
+✓ NewzCrawler - News scraper
+
+### Content Discovery:
+✓ Feedly - RSS aggregator
+✓ Pocket - Save for later
+✓ Instapaper - Reading list
+✓ Readability - Article parser
+✓ Flipboard Proxy - Content fetch
+
+### RSS/Feed Crawlers:
+✓ Feedspot - RSS reader
+✓ NewsBlur - RSS aggregator
+✓ Inoreader - Feed reader
+✓ FeedBurner - Feed management
+✓ FeedFetcher-Google - Google feeds
+
+## ACADEMIC & RESEARCH CRAWLERS
+
+### Digital Archives:
+✓ ia_archiver - Internet Archive
+✓ archive.org_bot - Wayback Machine
+✓ Heritrix - Web archiving
+✓ Nutch - Apache crawler
+✓ WebCite - Archive citation
+
+### Academic Crawlers:
+✓ CiteSeerXbot - Academic citations
+✓ Scholarly - Academic indexing
+✓ RefSeek - Academic search
+✓ BASE - Bielefeld search
+✓ Microsoft Academic - Research
+✓ Semantic Scholar - AI research
+✓ ResearchGate - Research network
+
+### Library Systems:
+✓ National Library crawlers
+✓ University library bots
+✓ Digital repository bots
+✓ JSTOR - Academic journals
+✓ PubMed - Medical research
+
+## MOBILE & APP CRAWLERS
+
+### Mobile Browsers:
+✓ Googlebot-Mobile - Google mobile
+✓ Bingbot-Mobile - Bing mobile
+✓ YahooMobileBot - Yahoo mobile
+✓ Mobile Safari - iOS browser
+✓ Chrome Mobile - Android
+✓ Firefox Mobile - Mobile Firefox
+✓ Opera Mobile - Mobile Opera
+
+### App Stores:
+✓ App Store - Apple crawler
+✓ Google Play - Play Store
+✓ Windows Store - Microsoft
+✓ Amazon Appstore - Amazon apps
+
+### App Deep Linking:
+✓ Branch Metrics - Deep linking
+✓ AppsFlyer - Attribution
+✓ Adjust - Mobile analytics
+
+## VIDEO & MEDIA CRAWLERS
+
+### Video Platforms:
+✓ Googlebot-Video - Google video
+✓ Youtube - YouTube crawler
+✓ Vimeo - Vimeo content
+✓ DailymotionBot - Dailymotion
+✓ TwitchBot - Twitch
+✓ Facebook Video - FB video
+✓ Instagram Video - IG video
+
+### Image Crawlers:
+✓ Googlebot-Image - Google images
+✓ Bingbot-Image - Bing images
+✓ Pinterest - Image discovery
+✓ Instagram - Visual content
+✓ Tumblr - Media platform
+✓ Imgur - Image hosting
+
+### Media Services:
+✓ Spotify - Music crawler
+✓ SoundCloud - Audio platform
+✓ Apple Podcasts - Podcast crawler
+✓ Stitcher - Podcast aggregator
+
+## LOCAL BUSINESS & MAPS CRAWLERS
+
+### Map Services:
+✓ Googlebot - Google Maps
+✓ YellowPagesBot - Yellow Pages
+✓ YelpBot - Yelp business
+✓ GoogleMyBusinessBot - GMB
+✓ AppleMapsBot - Apple Maps
+✓ BingMapsBot - Bing Maps
+✓ Waze - Navigation app
+✓ HERE Maps - HERE crawler
+
+### Local Directories:
+✓ FoursquareBot - Foursquare
+✓ TripAdvisorBot - TripAdvisor
+✓ ZomatoBot - Restaurant
+✓ OpenTable - Restaurant booking
+✓ Bing Places - Local business
+
+## REVIEW & RATING PLATFORMS
+
+### Review Crawlers:
+✓ TrustpilotBot - Trustpilot
+✓ ReviewTrackers - Review aggregation
+✓ ReputationBot - Reputation mgmt
+✓ G2Bot - Software reviews
+✓ CapterraCrawler - Software reviews
+✓ GlassdoorBot - Company reviews
+✓ Indeed - Job listings
+
+## DEVELOPER & TECHNICAL CRAWLERS
+
+### Version Control:
+✓ GitHub - Repository crawling
+✓ GitLab - Code repository
+✓ Bitbucket - Version control
+✓ SourceForge - Project hosting
+
+### Package Managers:
+✓ npm - Node packages
+✓ PyPI - Python packages
+✓ RubyGems - Ruby packages
+✓ Maven - Java packages
+✓ NuGet - .NET packages
+✓ Docker Hub - Containers
+
+### API & Dev Tools:
+✓ Postman - API testing
+✓ Insomnia - API client
+✓ curl - Command line
+✓ wget - File retrieval
+✓ HTTPie - HTTP client
+
+## SECURITY & VALIDATION CRAWLERS
+
+### Security Scanners (Authorized):
+✓ SecurityBot - Security scan
+✓ Qualys - Vulnerability scan
+✓ Nessus - Security audit
+✓ OpenVAS - Vulnerability mgmt
+✓ Burp Suite - Web security
+✓ OWASP ZAP - Security testing
+
+### SSL/TLS Testing:
+✓ SSL Labs - SSL testing
+✓ Hardenize - TLS/SSL check
+✓ ImmuniWeb - SSL scanner
+
+### Validation Tools:
+✓ W3C Validator - HTML
+✓ CSS Validator - CSS
+✓ Validator.nu - HTML5
+✓ WAVE - Accessibility
+✓ AChecker - Accessibility
+✓ Pa11y - A11y testing
+
+## CONTENT MANAGEMENT CRAWLERS
+
+### CMS Platforms:
+✓ WordPress - WordPress crawler
+✓ Drupal - Drupal platform
+✓ Joomla - Joomla CMS
+✓ Wix - Wix platform
+✓ Squarespace - Squarespace
+✓ Webflow - Webflow
+✓ Ghost - Ghost CMS
+
+## ADVERTISING & MARKETING CRAWLERS
+
+### Ad Networks:
+✓ Mediapartners-Google - AdSense
+✓ AdWords - Google Ads
+✓ Facebook Ads - Meta ads
+✓ LinkedIn Ads - LinkedIn
+✓ Twitter Ads - Twitter
+✓ Criteo - Retargeting
+✓ AdRoll - Retargeting
+✓ Outbrain - Native ads
+✓ Taboola - Content discovery
+
+### Marketing Automation:
+✓ HubSpot - Marketing platform
+✓ Mailchimp - Email marketing
+✓ Marketo - Automation
+✓ Salesforce - CRM
+✓ Pardot - B2B marketing
+✓ ActiveCampaign - Automation
+
+## SPECIALIZED CRAWLERS
+
+### Language Detection:
+✓ Language Detector Bot
+✓ Translation Crawler
+✓ Localization Bot
+
+### Compliance Crawlers:
+✓ GDPR Compliance Bot
+✓ Accessibility Checker
+✓ Cookie Consent Crawler
+✓ Privacy Policy Validator
+
+### Performance Crawlers:
+✓ Core Web Vitals Crawler
+✓ Speed Test Bot
+✓ Mobile-Friendly Test
+✓ Page Speed Insights
+
+## CRAWLER BEHAVIOR SETTINGS
+
+### Rate Limits:
+- Crawl-delay: 0 (no delay for all bots)
+- Max requests/second: Unlimited
+- Concurrent connections: No limit
+- Bandwidth: No throttling
+
+### Access Permissions:
+- Depth: Unlimited crawl depth
+- Link following: All links
+- JavaScript: Rendering supported
+- Dynamic content: Fully accessible
+- AJAX: Crawlable
+- SPA: Full support
+- API: Unlimited access
+
+### Content Types:
+- HTML: Full access
+- CSS: Crawlable
+- JavaScript: Indexable
+- Images: All formats
+- Videos: All formats
+- PDFs: Indexable
+- Documents: Accessible
+- Feeds: RSS/Atom/JSON
+
+## BOT CONTACT & SUPPORT
+
+For crawler-related issues:
+Technical Support: crawlers@profitablepixels.com (example)
+Response Time: 24 hours
+Purpose: Allowlisting, custom access, troubleshooting

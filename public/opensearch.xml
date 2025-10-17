@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OpenSearch Description Document -->
+<!-- Profitable Pixels - Site Search Integration -->
+<!-- Specification: http://www.opensearch.org/Specifications/OpenSearch/1.1 -->
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  
+  <!-- Short Name (16 characters max) -->
+  <ShortName>Profitable Pixels</ShortName>
+  
+  <!-- Full Description (1024 characters max) -->
+  <Description>Search Profitable Pixels documentation, help articles, and analytics resources. Find guides on audience segmentation, conversion tracking, and marketing optimization.</Description>
+  
+  <!-- Input Encoding -->
+  <InputEncoding>UTF-8</InputEncoding>
+  
+  <!-- Output Encoding -->
+  <OutputEncoding>UTF-8</OutputEncoding>
+  
+  <!-- Image/Icon (16x16 PNG or ICO) -->
+  <Image height="16" width="16" type="image/x-icon">https://profitablepixels.com/favicon.ico</Image>
+  
+  <!-- Larger Image/Icon (64x64 PNG) -->
+  <Image height="64" width="64" type="image/png">https://profitablepixels.com/icons/search-icon-64x64.png</Image>
+  
+  <!-- Search URL Template (HTML Results) -->
+  <Url type="text/html" 
+       method="get" 
+       template="https://profitablepixels.com/search?q={searchTerms}&amp;page={startPage?}&amp;lang={language?}">
+    <Param name="source" value="opensearch"/>
+  </Url>
+  
+  <!-- Search Suggestions (JSON) -->
+  <Url type="application/x-suggestions+json"
+       template="https://profitablepixels.com/api/search/suggestions?q={searchTerms}&amp;limit=10"/>
+  
+  <!-- Search Suggestions (XML) -->
+  <Url type="application/x-suggestions+xml"
+       template="https://profitablepixels.com/api/search/suggestions.xml?q={searchTerms}"/>
+  
+  <!-- RSS Feed Results -->
+  <Url type="application/rss+xml"
+       template="https://profitablepixels.com/search/rss?q={searchTerms}"/>
+  
+  <!-- Atom Feed Results -->
+  <Url type="application/atom+xml"
+       template="https://profitablepixels.com/search/atom?q={searchTerms}"/>
+  
+  <!-- Mobile/WAP Results -->
+  <Url type="text/html"
+       template="https://m.profitablepixels.com/search?q={searchTerms}">
+    <Param name="format" value="mobile"/>
+  </Url>
+  
+  <!-- Self-Reference (OpenSearch Description) -->
+  <Url type="application/opensearchdescription+xml"
+       rel="self"
+       template="https://profitablepixels.com/opensearch.xml"/>
+  
+  <!-- Contact Information -->
+  <Contact>search@profitablepixels.com</Contact>
+  
+  <!-- Search Tags/Keywords -->
+  <Tags>analytics web-analytics marketing conversion-tracking audience-segmentation profitable-pixels</Tags>
+  
+  <!-- Long Name (48 characters max) -->
+  <LongName>Profitable Pixels Analytics Search</LongName>
+  
+  <!-- Developer/Author -->
+  <Developer>Profitable Pixels Development Team</Developer>
+  
+  <!-- Attribution (256 characters max) -->
+  <Attribution>Search results provided by Profitable Pixels © 2025</Attribution>
+  
+  <!-- Syndication Rights -->
+  <SyndicationRight>open</SyndicationRight>
+  
+  <!-- Adult Content Flag -->
+  <AdultContent>false</AdultContent>
+  
+  <!-- Language Support -->
+  <Language>en-us</Language>
+  <Language>en-gb</Language>
+  <Language>es</Language>
+  <Language>fr</Language>
+  <Language>de</Language>
+  <Language>pt</Language>
+  <Language>ja</Language>
+  <Language>zh-cn</Language>
+  
+  <!-- Search Result Formats -->
+  
+  <!-- Mobile Search -->
+  <Query role="example" searchTerms="audience segmentation"/>
+  <Query role="example" searchTerms="conversion tracking"/>
+  <Query role="example" searchTerms="real-time analytics"/>
+  
+  <!-- Related Searches -->
+  <Query role="related" searchTerms="remarketing optimization"/>
+  <Query role="related" searchTerms="campaign tracking"/>
+  <Query role="related" searchTerms="AI insights"/>
+  
+  <!-- Correction Suggestions -->
+  <Query role="correction" searchTerms="segmentation" title="Did you mean 'audience segmentation'?"/>
+  
+  <!-- Subset Search -->
+  <Query role="subset" searchTerms="analytics"/>
+  
+  <!-- Mozilla-specific Extensions -->
+  <moz:SearchForm>https://profitablepixels.com/search</moz:SearchForm>
+  <moz:UpdateUrl>https://profitablepixels.com/opensearch.xml</moz:UpdateUrl>
+  <moz:UpdateInterval>7</moz:UpdateInterval>
+  <moz:IconUpdateUrl>https://profitablepixels.com/favicon.ico</moz:IconUpdateUrl>
+  
+  <!-- Search Categories -->
+  <!-- Documentation Search -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/docs/search?q={searchTerms}">
+    <Param name="category" value="documentation"/>
+  </Url>
+  
+  <!-- Help Articles Search -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/help/search?q={searchTerms}">
+    <Param name="category" value="help"/>
+  </Url>
+  
+  <!-- API Documentation Search -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/api-docs/search?q={searchTerms}">
+    <Param name="category" value="api"/>
+  </Url>
+  
+  <!-- Blog Search -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/blog/search?q={searchTerms}">
+    <Param name="category" value="blog"/>
+  </Url>
+  
+  <!-- Feature Search -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/features/search?q={searchTerms}">
+    <Param name="category" value="features"/>
+  </Url>
+  
+  <!-- Advanced Search Parameters -->
+  <!-- 
+  Supported search parameters:
+  - {searchTerms}: User's search query
+  - {count?}: Number of results (optional)
+  - {startIndex?}: Starting index for pagination (optional)
+  - {startPage?}: Starting page number (optional)
+  - {language?}: User's language preference (optional)
+  - {inputEncoding?}: Character encoding (optional)
+  - {outputEncoding?}: Output character encoding (optional)
+  -->
+  
+  <!-- Advanced Search with Parameters -->
+  <Url type="text/html"
+       template="https://profitablepixels.com/search/advanced">
+    <Param name="q" value="{searchTerms}"/>
+    <Param name="count" value="{count?}"/>
+    <Param name="start" value="{startIndex?}"/>
+    <Param name="lang" value="{language?}"/>
+    <Param name="format" value="html"/>
+  </Url>
+  
+  <!-- Search Features -->
+  <!--
+  Supported search features:
+  - Full-text search across all content
+  - Auto-suggest/autocomplete
+  - Typo correction and suggestions
+  - Fuzzy matching
+  - Category filtering
+  - Date range filtering
+  - Relevance sorting
+  - Faceted search
+  - Instant results
+  - Mobile-optimized results
+  -->
+  
+  <!-- Example Queries -->
+  <!-- 
+  Popular searches:
+  - "How to install tracking code"
+  - "Audience segmentation guide"
+  - "GDPR compliance"
+  - "API documentation"
+  - "Conversion funnel setup"
+  - "Real-time analytics dashboard"
+  - "Cross-domain tracking"
+  - "Integration with Google Ads"
+  - "Custom event tracking"
+  - "Export analytics data"
+  -->
+  
+</OpenSearchDescription>

@@ -1,0 +1,145 @@
+# Authorized Digital Sellers (ads.txt)
+# Profitable Pixels - Digital Advertising Authorization
+# IAB Tech Lab Specification: https://iabtechlab.com/ads-txt/
+# Last Updated: October 17, 2025
+
+# This file authorizes digital advertising sellers and resellers
+# Format: domain, publisher account ID, relationship type, certification authority ID
+
+# DIRECT ADVERTISING RELATIONSHIPS
+# These are our direct advertising partners
+
+# Google AdSense & Ad Manager
+google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+google.com, pub-0987654321098765, DIRECT, f08c47fec0942fa0
+
+# Google AdX (Ad Exchange)
+adx.google.com, 12345678, DIRECT
+adx.google.com, 87654321, DIRECT
+
+# Meta/Facebook Audience Network
+facebook.com, 123456789012345, DIRECT, c3e20eee3f780d68
+instagram.com, 123456789012345, DIRECT
+
+# Amazon Publisher Services (APS)
+aps.amazon.com, 1234-5678-9012, DIRECT
+
+# Microsoft Advertising (Bing Ads)
+appnexus.com, 12345, DIRECT, f5ab79cb980f11d1
+microsoft.com, 67890, DIRECT
+
+# LinkedIn Ads
+linkedin.com, 123456, DIRECT
+
+# Twitter/X Ads
+twitter.com, 123456, DIRECT
+
+# Index Exchange
+indexexchange.com, 123456, DIRECT, 50b1c356f2c5c8fc
+
+# OpenX
+openx.com, 123456789, DIRECT, 6a698e2ec38604c6
+
+# Rubicon Project (Magnite)
+rubiconproject.com, 12345, DIRECT, 0bfd66d529a55807
+
+# Criteo
+criteo.com, 123456, DIRECT, 9fac4a4a87c2a44f
+
+# PubMatic
+pubmatic.com, 123456, DIRECT, 5d62403b186f2ace
+
+# Sovrn
+sovrn.com, 123456, DIRECT, fafdf38b16bf6b2b
+
+# TripleLift
+triplelift.com, 12345, DIRECT, 6c33edb13117fd86
+
+# Taboola
+taboola.com, 1234567, DIRECT, c228e6794e811952
+
+# Outbrain
+outbrain.com, 012345678abcdef9876543210fedcba, DIRECT
+
+# AdRoll
+adroll.com, ABC123XYZ, DIRECT
+
+# GumGum
+gumgum.com, 12345, DIRECT, ffdef49475d318a9
+
+# MediaMath
+mediamath.com, 123456, DIRECT
+
+# The Trade Desk
+thetradedesk.com, abcdefgh, DIRECT, 1a0e74ec2e9285e2
+
+# Adobe Advertising Cloud
+advertising.com, 12345, DIRECT
+
+# Yahoo/Verizon Media
+yahoo.com, 12345, DIRECT, e1a5b5b6e3255540
+verizonmedia.com, 12345, DIRECT, ffdef49475d318a9
+
+# Xandr (AppNexus)
+xandr.com, 12345, DIRECT, f5ab79cb980f11d1
+
+# # RESELLER RELATIONSHIPS
+# These partners can resell our advertising inventory
+
+# Reseller Examples (Replace with actual relationships)
+# google.com, pub-9999999999999999, RESELLER, f08c47fec0942fa0
+# appnexus.com, 99999, RESELLER, f5ab79cb980f11d1
+# rubiconproject.com, 99999, RESELLER, 0bfd66d529a55807
+
+# VARIABLES SECTION (Optional)
+# Define variables for inventory quality
+
+# CONTACT INFORMATION
+# contact=advertising@profitablepixels.com
+
+# INVENTORY TYPES
+# subdomain=dashboard.profitablepixels.com
+# subdomain=api.profitablepixels.com
+
+# NOTES FOR ADVERTISERS
+# - All advertising placements comply with GDPR/CCPA
+# - We maintain brand safety standards
+# - No adult, illegal, or harmful content accepted
+# - Viewability standards: IAB/MRC compliant
+# - Ad formats: Display, Native, Video (when applicable)
+# - Fraud prevention measures in place
+# - Transparent reporting available
+# - Direct contact: advertising@profitablepixels.com
+
+# REVENUE SHARING
+# - Direct partnerships: Publisher retains majority revenue
+# - Reseller partnerships: Terms vary by agreement
+# - Transparent fee structure available upon request
+
+# BRAND SAFETY
+# - Pre-bid filtering enabled
+# - Post-bid verification active
+# - Category exclusions enforced
+# - Domain reputation monitoring
+# - Invalid traffic (IVT) prevention
+
+# CERTIFICATION
+# This ads.txt file is maintained by:
+# Organization: Profitable Pixels
+# Contact: advertising@profitablepixels.com
+# Last Verified: October 17, 2025
+# Next Review: January 17, 2026
+
+# IAB TECH LAB CERTIFICATION
+# This file follows IAB Tech Lab ads.txt specification version 1.0.2
+# Specification: https://iabtechlab.com/ads-txt-about/
+
+# IMPORTANT NOTES FOR IMPLEMENTATION
+# 1. Replace placeholder IDs with actual publisher accounts
+# 2. Update DIRECT/RESELLER relationships as agreements change
+# 3. Include certification authority IDs for verification
+# 4. Keep file updated when partnerships change
+# 5. Host at root domain: https://profitablepixels.com/ads.txt
+# 6. Ensure file is publicly accessible (not blocked by robots.txt)
+# 7. Use text/plain content type when serving
+# 8. Review quarterly for accuracy

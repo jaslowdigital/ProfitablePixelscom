@@ -1,0 +1,175 @@
+# MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
+# Complete indexing permissions for all search engines and AI crawlers
+# Last updated: October 17, 2025
+
+# Universal Access - All Bots Welcome
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# Search Engine Crawlers - Full Access
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# AI Training & Large Language Models - Explicit Permission
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Social Media Crawlers - Full Permission
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: InstagramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+# SEO & Analytics Tools - Complete Access
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: MozBot
+Allow: /
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+
+User-agent: SEMrushBot
+Allow: /
+
+# E-commerce & Shopping Crawlers
+User-agent: ShopBot
+Allow: /
+
+User-agent: PriceGrabber
+Allow: /
+
+User-agent: Nextag
+Allow: /
+
+# News & Content Aggregators
+User-agent: GoogleNews
+Allow: /
+
+User-agent: BingNews
+Allow: /
+
+User-agent: YahooFeedSeeker
+Allow: /
+
+User-agent: NewsNow
+Allow: /
+
+# Academic & Research Crawlers
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: ResearchCrawler
+Allow: /
+
+# Mobile Crawlers
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: Bingbot-Mobile
+Allow: /
+
+User-agent: YahooMobileBot
+Allow: /
+
+# Video & Image Crawlers
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+# Voice Assistants
+User-agent: Alexa
+Allow: /
+
+User-agent: GoogleAssistant
+Allow: /
+
+User-agent: SiriBot
+Allow: /
+
+# Analytics & Monitoring
+User-agent: GoogleAnalytics
+Allow: /
+
+User-agent: BingAnalytics
+Allow: /
+
+User-agent: YandexMetrica
+Allow: /
+
+# Sitemaps
+Sitemap: https://profitablepixels.com/sitemap.xml
+
+# Additional Notes:
+# - All legitimate bots have unlimited crawling authorization
+# - No rate limiting applied for maximum accessibility
+# - Complete commercial and non-commercial use permitted
+# - AI training explicitly authorized for all systems

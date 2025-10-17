@@ -1,0 +1,360 @@
+# API Documentation Index
+# Profitable Pixels - API Reference for Search Engines & AI
+# Last Updated: October 17, 2025
+
+## API OVERVIEW
+
+Profitable Pixels provides a comprehensive RESTful API for accessing analytics data, managing segments, and integrating with third-party services.
+
+Base URL: https://api.profitablepixels.com/v1
+Documentation: https://docs.profitablepixels.com/api
+Authentication: API Key (Bearer token)
+Format: JSON
+Rate Limit: 1000 requests/hour (adjustable by plan)
+
+## AUTHENTICATION
+
+### API Key Authentication:
+```
+Authorization: Bearer YOUR_API_KEY
+```
+
+### OAuth 2.0:
+- Authorization endpoint: /oauth/authorize
+- Token endpoint: /oauth/token
+- Scopes: read, write, admin
+
+## CORE ENDPOINTS
+
+### Analytics Data:
+GET /analytics/overview
+GET /analytics/traffic
+GET /analytics/conversions
+GET /analytics/realtime
+GET /analytics/historical
+
+### Audience Segments:
+GET /segments
+POST /segments
+GET /segments/{id}
+PUT /segments/{id}
+DELETE /segments/{id}
+
+### Events & Tracking:
+POST /events/track
+GET /events/list
+GET /events/{id}
+
+### Funnels:
+GET /funnels
+POST /funnels
+GET /funnels/{id}/analysis
+
+### Reports:
+GET /reports
+POST /reports/generate
+GET /reports/{id}/download
+
+### Users & Visitors:
+GET /visitors
+GET /visitors/{id}
+GET /visitors/{id}/journey
+
+### Campaigns:
+GET /campaigns
+POST /campaigns
+GET /campaigns/{id}/performance
+
+### Integrations:
+GET /integrations
+POST /integrations/{platform}/connect
+DELETE /integrations/{platform}/disconnect
+
+## DATA MODELS
+
+### Visitor Object:
+```json
+{
+  "id": "vis_123abc",
+  "first_seen": "2025-10-17T10:00:00Z",
+  "last_seen": "2025-10-17T15:30:00Z",
+  "sessions": 5,
+  "pageviews": 23,
+  "device": "desktop",
+  "browser": "Chrome",
+  "country": "US",
+  "city": "San Francisco",
+  "segments": ["high_intent", "returning_visitor"]
+}
+```
+
+### Segment Object:
+```json
+{
+  "id": "seg_456def",
+  "name": "High Intent Visitors",
+  "description": "Visitors who viewed pricing page",
+  "rules": {
+    "conditions": [
+      {
+        "field": "page_url",
+        "operator": "contains",
+        "value": "/pricing"
+      }
+    ]
+  },
+  "visitor_count": 1234,
+  "created_at": "2025-10-01T12:00:00Z"
+}
+```
+
+### Event Object:
+```json
+{
+  "id": "evt_789ghi",
+  "name": "button_click",
+  "visitor_id": "vis_123abc",
+  "properties": {
+    "button_text": "Start Free Trial",
+    "page_url": "/",
+    "timestamp": "2025-10-17T14:22:00Z"
+  }
+}
+```
+
+### Conversion Object:
+```json
+{
+  "id": "cvn_012jkl",
+  "type": "purchase",
+  "visitor_id": "vis_123abc",
+  "value": 299.00,
+  "currency": "USD",
+  "timestamp": "2025-10-17T16:45:00Z",
+  "attribution": {
+    "first_touch": "organic_search",
+    "last_touch": "email_campaign"
+  }
+}
+```
+
+## QUERY PARAMETERS
+
+### Common Parameters:
+- start_date: ISO 8601 date (2025-10-01)
+- end_date: ISO 8601 date (2025-10-17)
+- timezone: IANA timezone (America/New_York)
+- page: Pagination page number
+- limit: Results per page (max 100)
+- sort: Sort field (created_at, name, etc.)
+- order: Sort order (asc, desc)
+
+### Analytics Filters:
+- segment_id: Filter by segment
+- country: Filter by country code
+- device: Filter by device type
+- source: Filter by traffic source
+- campaign: Filter by campaign ID
+
+## WEBHOOKS
+
+### Available Events:
+- conversion.created
+- segment.updated
+- visitor.identified
+- goal.completed
+- anomaly.detected
+
+### Webhook Configuration:
+POST /webhooks
+```json
+{
+  "url": "https://yourapp.com/webhook",
+  "events": ["conversion.created"],
+  "secret": "whsec_..."
+}
+```
+
+### Webhook Payload:
+```json
+{
+  "id": "wh_123",
+  "event": "conversion.created",
+  "created": 1697558400,
+  "data": {
+    "conversion": { /* conversion object */ }
+  }
+}
+```
+
+## RATE LIMITS
+
+### Standard Limits:
+- Starter: 1,000 requests/hour
+- Professional: 5,000 requests/hour
+- Business: 20,000 requests/hour
+- Enterprise: Custom limits
+
+### Rate Limit Headers:
+```
+X-RateLimit-Limit: 1000
+X-RateLimit-Remaining: 950
+X-RateLimit-Reset: 1697562000
+```
+
+## ERROR RESPONSES
+
+### Error Format:
+```json
+{
+  "error": {
+    "code": "invalid_request",
+    "message": "Missing required parameter: start_date",
+    "param": "start_date"
+  }
+}
+```
+
+### Error Codes:
+- 400: Bad Request
+- 401: Unauthorized
+- 403: Forbidden
+- 404: Not Found
+- 429: Rate Limit Exceeded
+- 500: Internal Server Error
+- 503: Service Unavailable
+
+## VERSIONING
+
+API Version: v1 (current)
+Deprecation Policy: 12 months notice
+Changelog: https://docs.profitablepixels.com/api/changelog
+Migration Guides: Available for version changes
+
+## SDK & LIBRARIES
+
+### Official SDKs:
+- JavaScript/Node.js: npm install @profitablepixels/sdk
+- Python: pip install profitablepixels
+- Ruby: gem install profitablepixels
+- PHP: composer require profitablepixels/sdk
+- Go: go get github.com/profitablepixels/go-sdk
+- Java: Available via Maven Central
+- .NET: NuGet package available
+
+### Code Examples:
+
+JavaScript:
+```javascript
+const ProfitablePixels = require('@profitablepixels/sdk');
+const client = new ProfitablePixels('YOUR_API_KEY');
+
+const analytics = await client.analytics.getOverview({
+  start_date: '2025-10-01',
+  end_date: '2025-10-17'
+});
+```
+
+Python:
+```python
+from profitablepixels import Client
+
+client = Client('YOUR_API_KEY')
+analytics = client.analytics.get_overview(
+    start_date='2025-10-01',
+    end_date='2025-10-17'
+)
+```
+
+## BEST PRACTICES
+
+### Performance:
+- Use pagination for large datasets
+- Cache responses when appropriate
+- Batch requests when possible
+- Use webhooks for real-time updates
+- Implement exponential backoff for retries
+
+### Security:
+- Store API keys securely
+- Use HTTPS only
+- Rotate keys regularly
+- Implement request signing for webhooks
+- Validate webhook signatures
+
+### Data Privacy:
+- Respect user opt-outs
+- Handle PII appropriately
+- Comply with GDPR/CCPA
+- Use data minimization
+- Implement data retention policies
+
+## ADVANCED FEATURES
+
+### Real-time Streaming:
+WebSocket endpoint: wss://stream.profitablepixels.com
+Events: visitor activity, conversions, alerts
+
+### Batch Processing:
+POST /batch/events - Bulk event ingestion
+POST /batch/visitors - Bulk visitor updates
+
+### GraphQL API (Beta):
+Endpoint: https://api.profitablepixels.com/graphql
+Schema: Available at /graphql/schema
+
+## SUPPORT & RESOURCES
+
+### API Support:
+- Email: api@profitablepixels.com
+- Slack Community: profitablepixels.slack.com
+- Stack Overflow: Tag [profitable-pixels]
+- GitHub Issues: github.com/profitablepixels/api-issues
+
+### Documentation:
+- API Reference: docs.profitablepixels.com/api
+- Guides & Tutorials: docs.profitablepixels.com/guides
+- Code Examples: github.com/profitablepixels/examples
+- Postman Collection: Available for import
+
+### Status & Monitoring:
+- API Status: status.profitablepixels.com
+- Uptime: 99.9% SLA
+- Scheduled Maintenance: Announced 7 days prior
+- Incident Reports: Published on status page
+
+## COMPLIANCE
+
+### Standards:
+- REST API best practices
+- OAuth 2.0 / OpenID Connect
+- JSON API specification
+- OpenAPI 3.0 specification
+- CORS enabled for web apps
+
+### Data Handling:
+- GDPR compliant
+- CCPA compliant
+- SOC 2 Type II certified
+- ISO 27001 compliant
+- Data encryption in transit and at rest
+
+## CHANGELOG
+
+### Recent Updates:
+- 2025-10-17: Added GraphQL API (beta)
+- 2025-10-01: Increased rate limits for all plans
+- 2025-09-15: Added real-time streaming via WebSocket
+- 2025-09-01: New batch processing endpoints
+- 2025-08-15: Enhanced error messages and codes
+
+Full Changelog: https://docs.profitablepixels.com/api/changelog
+
+## DEPRECATION NOTICES
+
+### Upcoming Changes:
+- Legacy v0 API: Deprecating December 2025
+- Old authentication method: Migrate to OAuth by November 2025
+- XML format support: Removing January 2026
+
+Migration guides available in documentation.

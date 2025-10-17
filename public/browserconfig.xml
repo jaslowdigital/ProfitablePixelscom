@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Browser Configuration for Windows Tiles & Microsoft Edge -->
+<!-- Profitable Pixels - Windows Integration -->
+<browserconfig>
+  <msapplication>
+    <!-- Windows 8/10/11 Tile Configuration -->
+    <tile>
+      <!-- Small Tile 70x70 -->
+      <square70x70logo src="/tiles/mstile-70x70.png"/>
+      
+      <!-- Medium Tile 150x150 (Default) -->
+      <square150x150logo src="/tiles/mstile-150x150.png"/>
+      
+      <!-- Wide Tile 310x150 -->
+      <wide310x150logo src="/tiles/mstile-310x150.png"/>
+      
+      <!-- Large Tile 310x310 -->
+      <square310x310logo src="/tiles/mstile-310x310.png"/>
+      
+      <!-- Tile Background Color -->
+      <TileColor>#6366f1</TileColor>
+    </tile>
+    
+    <!-- Polling Frequency for Live Tiles -->
+    <polling-uri src="/notifications/tile-feed1.xml"/>
+    <polling-uri2 src="/notifications/tile-feed2.xml"/>
+    <polling-uri3 src="/notifications/tile-feed3.xml"/>
+    <polling-uri4 src="/notifications/tile-feed4.xml"/>
+    <polling-uri5 src="/notifications/tile-feed5.xml"/>
+    <frequency>30</frequency>
+    
+    <!-- Badge Updates -->
+    <badge>
+      <polling-uri src="/notifications/badge-feed.xml"/>
+      <frequency>30</frequency>
+    </badge>
+    
+    <!-- Toast Notifications -->
+    <notification>
+      <polling-uri src="/notifications/toast-feed1.xml"/>
+      <polling-uri2 src="/notifications/toast-feed2.xml"/>
+      <polling-uri3 src="/notifications/toast-feed3.xml"/>
+      <frequency>30</frequency>
+      <cycle>1</cycle>
+    </notification>
+    
+    <!-- Task Configuration -->
+    <task name="Analytics Update">
+      <backgroundColor>#0f172a</backgroundColor>
+      <foregroundText>light</foregroundText>
+      <square70x70logo src="/tiles/task-analytics-70x70.png"/>
+      <square150x150logo src="/tiles/task-analytics-150x150.png"/>
+    </task>
+    
+    <task name="Conversion Alert">
+      <backgroundColor>#10b981</backgroundColor>
+      <foregroundText>light</foregroundText>
+      <square70x70logo src="/tiles/task-conversion-70x70.png"/>
+      <square150x150logo src="/tiles/task-conversion-150x150.png"/>
+    </task>
+    
+    <task name="Traffic Report">
+      <backgroundColor>#6366f1</backgroundColor>
+      <foregroundText>light</foregroundText>
+      <square70x70logo src="/tiles/task-traffic-70x70.png"/>
+      <square150x150logo src="/tiles/task-traffic-150x150.png"/>
+    </task>
+  </msapplication>
+  
+  <!-- Microsoft Edge Pinned Site Features -->
+  <edge>
+    <!-- Jump List Tasks -->
+    <jumplist>
+      <!-- Recent Pages -->
+      <item>
+        <name>Dashboard</name>
+        <action-uri>/dashboard</action-uri>
+        <icon-uri>/icons/jumplist-dashboard.ico</icon-uri>
+      </item>
+      
+      <item>
+        <name>Analytics Reports</name>
+        <action-uri>/reports</action-uri>
+        <icon-uri>/icons/jumplist-reports.ico</icon-uri>
+      </item>
+      
+      <item>
+        <name>Audience Segments</name>
+        <action-uri>/segments</action-uri>
+        <icon-uri>/icons/jumplist-segments.ico</icon-uri>
+      </item>
+      
+      <item>
+        <name>Real-time View</name>
+        <action-uri>/realtime</action-uri>
+        <icon-uri>/icons/jumplist-realtime.ico</icon-uri>
+      </item>
+      
+      <item>
+        <name>Settings</name>
+        <action-uri>/settings</action-uri>
+        <icon-uri>/icons/jumplist-settings.ico</icon-uri>
+      </item>
+    </jumplist>
+    
+    <!-- Taskbar Thumbnail Buttons -->
+    <toolbar>
+      <button>
+        <name>Refresh Data</name>
+        <icon>/icons/toolbar-refresh.ico</icon>
+        <action>/api/refresh</action>
+      </button>
+      
+      <button>
+        <name>New Report</name>
+        <icon>/icons/toolbar-newreport.ico</icon>
+        <action>/reports/new</action>
+      </button>
+      
+      <button>
+        <name>Notifications</name>
+        <icon>/icons/toolbar-notifications.ico</icon>
+        <action>/notifications</action>
+      </button>
+    </toolbar>
+    
+    <!-- Taskbar Overlay Icon -->
+    <overlay>
+      <icon>/icons/overlay-alert.ico</icon>
+      <description>New conversion alert</description>
+    </overlay>
+    
+    <!-- Window Features -->
+    <window>
+      <height>800</height>
+      <width>1280</width>
+    </window>
+  </edge>
+  
+  <!-- Additional Microsoft Configuration -->
+  <microsoft>
+    <!-- Application Name -->
+    <application-name>Profitable Pixels</application-name>
+    
+    <!-- Tooltip -->
+    <tooltip>Profitable Pixels - Web Analytics Platform</tooltip>
+    
+    <!-- Start URL -->
+    <starturl>/</starturl>
+    
+    <!-- Navigation Button Color -->
+    <navbutton-color>#6366f1</navbutton-color>
+    
+    <!-- Window Size -->
+    <window>
+      <width>1280</width>
+      <height>800</height>
+    </window>
+    
+    <!-- Live Tile Settings -->
+    <TileImage src="/tiles/default-tile.png"/>
+    <TileColor>#6366f1</TileColor>
+    
+    <!-- Badge Settings -->
+    <badge>
+      <polling-uri src="/notifications/badge.xml"/>
+      <frequency>30</frequency>
+    </badge>
+    
+    <!-- Theme Color -->
+    <theme-color>#6366f1</theme-color>
+  </microsoft>
+  
+  <!-- Notification Templates -->
+  <notifications>
+    <!-- Template for Analytics Updates -->
+    <template id="analytics-update">
+      <visual>
+        <binding template="TileSquare150x150Text04">
+          <text id="1">Analytics Update</text>
+          <text id="2">Traffic: +15%</text>
+        </binding>
+        <binding template="TileWide310x150Text03">
+          <text id="1">Analytics Update Available</text>
+          <text id="2">Traffic increased by 15% today</text>
+        </binding>
+      </visual>
+    </template>
+    
+    <!-- Template for Conversion Alerts -->
+    <template id="conversion-alert">
+      <visual>
+        <binding template="TileSquare150x150Text04">
+          <text id="1">Conversion Alert</text>
+          <text id="2">+23% today</text>
+        </binding>
+        <binding template="TileWide310x150Text03">
+          <text id="1">New Conversions</text>
+          <text id="2">Conversion rate up 23% from yesterday</text>
+        </binding>
+      </visual>
+    </template>
+    
+    <!-- Template for Traffic Reports -->
+    <template id="traffic-report">
+      <visual>
+        <binding template="TileSquare150x150PeekImageAndText04">
+          <image id="1" src="/tiles/traffic-icon.png"/>
+          <text id="1">Traffic Report</text>
+          <text id="2">1.2K visitors</text>
+        </binding>
+        <binding template="TileWide310x150PeekImage02">
+          <image id="1" src="/tiles/traffic-banner.png"/>
+          <text id="1">Daily Traffic Report</text>
+          <text id="2">1,234 visitors today</text>
+        </binding>
+      </visual>
+    </template>
+  </notifications>
+  
+  <!-- Site Features -->
+  <features>
+    <!-- Enable Windows Integration -->
+    <feature name="windows-integration" enabled="true"/>
+    
+    <!-- Enable Live Tiles -->
+    <feature name="live-tiles" enabled="true"/>
+    
+    <!-- Enable Notifications -->
+    <feature name="notifications" enabled="true"/>
+    
+    <!-- Enable Jump Lists -->
+    <feature name="jump-lists" enabled="true"/>
+    
+    <!-- Enable Taskbar Integration -->
+    <feature name="taskbar-integration" enabled="true"/>
+  </features>
+</browserconfig>
