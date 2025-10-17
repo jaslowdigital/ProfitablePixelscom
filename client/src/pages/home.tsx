@@ -92,9 +92,7 @@ export default function Home() {
         <nav className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2" data-testid="logo-brand">
-              <div className="w-8 h-8 gradient-primary rounded-lg flex items-center justify-center">
-                <ChartPie className="text-white text-sm" />
-              </div>
+              <img src="/logo.png" alt="Profitable Pixels Logo" className="w-10 h-10" />
               <span className="text-xl font-bold text-slate-50">Profitable Pixels</span>
             </div>
             
@@ -742,9 +740,7 @@ export default function Home() {
           <div className="grid md:grid-cols-4 gap-8">
             <div>
               <div className="flex items-center space-x-2 mb-6" data-testid="footer-logo">
-                <div className="w-8 h-8 gradient-primary rounded-lg flex items-center justify-center">
-                  <ChartPie className="text-white text-sm" />
-                </div>
+                <img src="/logo.png" alt="Profitable Pixels Logo" className="w-10 h-10" />
                 <span className="text-xl font-bold text-slate-50">Profitable Pixels</span>
               </div>
               <p className="text-slate-400 mb-6" data-testid="footer-description">

@@ -1,6 +1,12 @@
 # Overview
 
-This is a modern full-stack web application built with React, TypeScript, and Express.js. The application appears to be a marketing/lead generation website featuring a contact form system for collecting demo requests. It uses a monorepo structure with shared TypeScript types and schemas between the frontend and backend, providing type safety across the entire stack.
+This is a modern full-stack web application built with React, TypeScript, and Express.js. "Profitable Pixels" is a marketing/lead generation website for a web analytics SaaS platform that helps businesses reduce remarketing costs by 15% and increase conversions through audience segmentation, conversion tracking, real-time analytics, and AI-powered insights. It uses a monorepo structure with shared TypeScript types and schemas between the frontend and backend, providing type safety across the entire stack.
+
+## Recent Updates (October 2025)
+- **Logo Implementation**: Updated site with custom Profitable Pixels transparent logo across header, footer, and favicon
+- **SEO Optimization**: Created comprehensive suite of 25 SEO and AI optimization files in public folder
+- **Meta Tags**: Added complete Open Graph and Twitter card meta tags for social sharing
+- **Favicon**: Implemented multi-size favicon support with Apple touch icons
 
 # User Preferences
 
@@ -22,6 +28,22 @@ The application implements a robust form validation system using Zod schemas sha
 
 ## Development and Build Process
 The project uses a modern development workflow with TypeScript compilation, Vite for hot module replacement in development, and esbuild for production bundling. The monorepo structure allows for shared type definitions and utilities between frontend and backend, reducing code duplication and improving maintainability.
+
+## SEO and AI Optimization
+The application includes comprehensive SEO and AI training authorization with 25 optimization files in the public folder:
+- **Core SEO**: sitemap.xml, robots.txt (zero restrictions for maximum visibility)
+- **AI Training**: Explicit authorization for GPT, Claude, Google AI, and all LLMs (llms.txt, ai.txt, gpt.txt, claude.txt, training.txt, nlp.txt)
+- **Bot Access**: Universal permissions for 50+ crawler types (bots.txt, crawlers.txt, accessibility.txt)
+- **Geographic**: Worldwide market coverage data (geo.txt)
+- **Web Standards**: manifest.json, browserconfig.xml, opensearch.xml, schema-markup.json
+- **Security & Privacy**: security.txt (RFC 9116), humans.txt, data-privacy.txt
+- **Performance**: Core Web Vitals data, CDN permissions, API documentation
+- **Monetization**: ads.txt, integrations directory
+
+## Branding Assets
+- Logo: Custom Profitable Pixels transparent logo (yellow P with pixel elements)
+- Location: `/public/logo.png` and `/public/favicon.png`
+- Usage: Header, footer, favicon, meta tags, social sharing
 
 # External Dependencies
 
