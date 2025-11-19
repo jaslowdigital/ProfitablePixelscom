@@ -27,7 +27,9 @@ import {
   Star,
   Twitter,
   Linkedin,
-  Github
+  Github,
+  Phone,
+  Mail
 } from "lucide-react";
 
 export default function Home() {
@@ -597,7 +599,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <h3 className="text-2xl font-semibold mb-6" data-testid="what-you-get-title">What You'll Get:</h3>
-              <div className="space-y-4">
+              <div className="space-y-4 mb-8">
                 <div className="flex items-start" data-testid="benefit-audit">
                   <CheckCircle className="text-accent mr-3 mt-1 h-5 w-5" />
                   <div>
@@ -624,6 +626,26 @@ export default function Home() {
                   <div>
                     <div className="font-semibold">30-Day Free Trial</div>
                     <div className="text-slate-400 text-sm">Full access to all premium features</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="border-t border-slate-700 pt-6">
+                <h4 className="text-lg font-semibold mb-4">Contact Us</h4>
+                <div className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <Phone className="w-5 h-5 text-primary" />
+                    <div>
+                      <div className="text-sm text-slate-400">Call us today</div>
+                      <a href="tel:+12159862785" className="text-lg font-semibold hover:text-primary transition-colors" data-testid="contact-phone">(215) 986 2785</a>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <Mail className="w-5 h-5 text-primary" />
+                    <div>
+                      <div className="text-sm text-slate-400">Email us</div>
+                      <a href="mailto:hello@profitablepixels.com" className="font-semibold hover:text-primary transition-colors" data-testid="contact-email">hello@profitablepixels.com</a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -747,6 +769,16 @@ export default function Home() {
               <p className="text-slate-400 mb-6" data-testid="footer-description">
                 Advanced web analytics that helps businesses reduce remarketing costs and maximize conversions through intelligent audience segmentation.
               </p>
+              <div className="space-y-3 mb-6">
+                <div className="flex items-center gap-2 text-slate-400">
+                  <Phone className="w-4 h-4" />
+                  <a href="tel:+12159862785" className="hover:text-primary transition-colors" data-testid="footer-phone">(215) 986 2785</a>
+                </div>
+                <div className="flex items-center gap-2 text-slate-400">
+                  <Mail className="w-4 h-4" />
+                  <a href="mailto:hello@profitablepixels.com" className="hover:text-primary transition-colors" data-testid="footer-email">hello@profitablepixels.com</a>
+                </div>
+              </div>
               <div className="flex space-x-4" data-testid="social-links">
                 <a href="#" className="text-slate-400 hover:text-primary transition-colors" data-testid="link-twitter">
                   <Twitter className="h-5 w-5" />
