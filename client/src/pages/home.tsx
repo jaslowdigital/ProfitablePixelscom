@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -784,6 +785,7 @@ export default function Home() {
               <div className="space-y-3">
                 <a href="#" className="block text-slate-400 hover:text-primary transition-colors" data-testid="link-about">About</a>
                 <a href="#" className="block text-slate-400 hover:text-primary transition-colors" data-testid="link-careers">Careers</a>
+                <Link href="/locations" className="block text-slate-400 hover:text-primary transition-colors" data-testid="link-montgomery-county">Montgomery County</Link>
                 <a href="#" className="block text-slate-400 hover:text-primary transition-colors" data-testid="link-contact">Contact</a>
                 <a href="#" className="block text-slate-400 hover:text-primary transition-colors" data-testid="link-privacy">Privacy Policy</a>
               </div>
