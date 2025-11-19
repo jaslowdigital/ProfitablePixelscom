@@ -32,8 +32,36 @@ export default function LocationsPage() {
       </Helmet>
 
       <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white">
+        {/* Header */}
+        <header className="fixed top-0 w-full z-50 bg-slate-950/95 backdrop-blur-sm border-b border-slate-800" data-testid="header-navigation">
+          <nav className="container mx-auto px-6 py-4">
+            <div className="flex items-center justify-between">
+              <Link href="/" className="flex items-center space-x-2" data-testid="logo-brand">
+                <img src="/logo.png" alt="Profitable Pixels Logo" className="w-10 h-10" />
+                <span className="text-xl font-bold text-slate-50">Profitable Pixels</span>
+              </Link>
+              
+              <div className="hidden md:flex items-center space-x-8" data-testid="nav-links">
+                <Link href="/#features" className="text-slate-300 hover:text-yellow-400 transition-colors" data-testid="link-features">Features</Link>
+                <Link href="/#how-it-works" className="text-slate-300 hover:text-yellow-400 transition-colors" data-testid="link-how-it-works">How It Works</Link>
+                <Link href="/#benefits" className="text-slate-300 hover:text-yellow-400 transition-colors" data-testid="link-benefits">Benefits</Link>
+                <Link href="/#contact" className="text-slate-300 hover:text-yellow-400 transition-colors" data-testid="link-contact">Contact</Link>
+              </div>
+              
+              <div className="flex items-center space-x-4" data-testid="header-actions">
+                <Button variant="ghost" className="text-slate-300 hover:text-yellow-400" data-testid="button-sign-in">
+                  Sign In
+                </Button>
+                <Button className="bg-yellow-500 hover:bg-yellow-600 text-black px-6 py-2 font-medium" data-testid="button-get-started">
+                  <Link href="/#demo-form">Get Started</Link>
+                </Button>
+              </div>
+            </div>
+          </nav>
+        </header>
+
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-r from-yellow-600 to-yellow-500">
+        <section className="pt-24 pb-20 bg-gradient-to-r from-yellow-600 to-yellow-500">
           <div className="container mx-auto px-6 text-center">
             <h1 className="text-5xl md:text-6xl font-bold text-black mb-6" data-testid="locations-title">
               Montgomery County Business Marketing
