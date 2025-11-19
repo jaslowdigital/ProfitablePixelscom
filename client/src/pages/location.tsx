@@ -48,7 +48,7 @@ export default function LocationPage() {
           "name": `Profitable Pixels - ${location.name} ${location.serviceName}`,
           "description": location.metaDescription,
           "url": `https://profitablepixels.com/location/${location.slug}`,
-          "telephone": "+1-555-PROFITABLE",
+          "telephone": "+1-215-986-2170",
           "email": "hello@profitablepixels.com",
           "address": {
             "@type": "PostalAddress",
@@ -496,7 +496,7 @@ export default function LocationPage() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
-                <span>+1-555-PROFITABLE</span>
+                <span>+1 (215) 986-2170</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-5 h-5" />
