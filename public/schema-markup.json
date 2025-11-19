@@ -27,7 +27,7 @@
       "contactPoint": [
         {
           "@type": "ContactPoint",
-          "telephone": "+1-215-986-2170",
+          "telephone": "+1-215-986-2785",
           "contactType": "customer service",
           "email": "support@profitablepixels.com",
           "availableLanguage": ["en", "es", "fr", "de", "pt", "ja", "zh"],
@@ -35,7 +35,7 @@
         },
         {
           "@type": "ContactPoint",
-          "telephone": "+1-215-986-2170",
+          "telephone": "+1-215-986-2785",
           "contactType": "sales",
           "email": "sales@profitablepixels.com",
           "availableLanguage": ["en"],
