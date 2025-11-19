@@ -2,7 +2,14 @@
 
 This is a modern full-stack web application built with React, TypeScript, and Express.js. "Profitable Pixels" is a marketing/lead generation website for a web analytics SaaS platform that helps businesses reduce remarketing costs by 15% and increase conversions through audience segmentation, conversion tracking, real-time analytics, and AI-powered insights. It uses a monorepo structure with shared TypeScript types and schemas between the frontend and backend, providing type safety across the entire stack.
 
-## Recent Updates (October 2025)
+## Recent Updates (November 2025)
+- **Location Pages**: Created 76 SEO-optimized location landing pages for Montgomery County, PA towns with complete heading hierarchy (H1-H6), schema markup, and geo-targeting
+- **Hero Images**: Generated 76 AI-powered hero images for location pages with SEO-optimized naming (slug-business-marketing.jpg)
+- **Sitemap Update**: Updated sitemap.xml with all 77 location URLs (76 towns + locations index page)
+- **Schema Markup**: Implemented LocalBusiness, Service, and BreadcrumbList JSON-LD schema for all location pages
+- **Social Media**: Added absolute URLs for Open Graph and Twitter meta tags for proper social sharing previews
+
+## Previous Updates (October 2025)
 - **Analytics Tracking**: Installed Google Analytics 4 (G-LVNT65DB7H) and Google Tag Manager (GTM-NDQHS6M8) for comprehensive user tracking and analytics
 - **Logo Implementation**: Updated site with custom Profitable Pixels transparent logo across header, footer, and favicon
 - **SEO Optimization**: Created comprehensive suite of 25 SEO and AI optimization files in public folder
@@ -17,6 +24,17 @@ Preferred communication style: Simple, everyday language.
 
 ## Frontend Architecture
 The client is built with React 18 and TypeScript, using Vite as the build tool and development server. The UI is constructed with shadcn/ui components built on top of Radix UI primitives, providing a comprehensive design system with Tailwind CSS for styling. The application uses Wouter for lightweight client-side routing and TanStack Query for server state management and API calls.
+
+## Location Pages Architecture
+The application features 76 SEO-optimized location landing pages targeting Montgomery County, PA municipalities for local business marketing services. Each location page includes:
+- **Data Structure**: Static location data stored in `shared/locations.ts` with metadata for name, slug, coordinates, service descriptions, and SEO content
+- **Dynamic Routing**: Routes at `/location/:location` render personalized pages for each town using `client/src/pages/location.tsx`
+- **Locations Index**: Aggregate page at `/locations` (`client/src/pages/locations.tsx`) displaying all 76 locations in a searchable grid
+- **SEO Optimization**: Each page features unique meta tags (title, description, Open Graph, Twitter cards), geo-targeting meta tags, and JSON-LD schema markup (LocalBusiness, Service, BreadcrumbList)
+- **Hero Images**: Custom AI-generated hero images stored at `/client/public/hero-images/` with SEO-friendly naming (`{slug}-business-marketing.jpg`)
+- **Semantic HTML**: Complete H1-H6 heading hierarchy with semantic keywords for search engine optimization
+- **Internal Linking**: Breadcrumb navigation (Home > Locations > City) and cross-linking between location pages
+- **Sitemap**: All 77 location URLs registered in `public/sitemap.xml` for search engine discovery
 
 ## Backend Architecture
 The server is built with Express.js and TypeScript, following a RESTful API design pattern. It uses a layered architecture with separate concerns for routing (`routes.ts`) and data storage (`storage.ts`). The current implementation uses in-memory storage with a clean interface that can be easily swapped for a database implementation. The server includes middleware for request logging, JSON parsing, and error handling.
